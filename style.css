@@ -1,30 +1,81 @@
-.hero{
-    background: linear-gradient(135deg, #1f2933, #0f172a, #111827);
-    background-size: 400% 400%;
-    animation: bgmove 8s ease infinite;
-    color: #ffffff;
-    padding: 70px 20px;
-    text-align: center;
-    font-family: 'Segoe UI', sans-serif;
-    letter-spacing: 1px;
+/* Google Stylish Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
 }
 
-@keyframes bgmove {
-    0%{background-position:0% 50%}
-    50%{background-position:100% 50%}
-    100%{background-position:0% 50%}
+body{
+    background:
+      linear-gradient(rgba(0,0,0,0.60), rgba(0,0,0,0.60)),
+      url("https://www.transparenttextures.com/patterns/cubes.png");
+    background-color:#0f2027;
+    min-height:100vh;
+    color:#ffffff;
 }
 
-.hero h1{
-    font-size: 40px;
-    font-weight: 800;
-    text-transform: uppercase;
-    background: linear-gradient(to right, #facc15, #ffffff, #22d3ee);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+/* Main Container */
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:20px;
 }
 
-.hero p{
-    font-size: 16px;
-    opacity: 0.9;
+/* Headline Style */
+h1{
+    font-size:2.3rem;
+    text-align:center;
+    margin-bottom:15px;
+    color:#00ffe7;
+    text-shadow:0 0 10px #00ffe7, 0 0 20px #00ffe7;
+}
+
+/* Sub Heading */
+h2{
+    color:#ffb703;
+    text-align:center;
+    margin-bottom:25px;
+}
+
+/* Card / Box */
+.card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:20px;
+    box-shadow:0 0 15px rgba(0,255,255,0.3);
+}
+
+/* Buttons */
+button, .btn{
+    background:linear-gradient(135deg,#00ffe7,#00b4d8);
+    border:none;
+    padding:10px 22px;
+    border-radius:25px;
+    color:#000;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover, .btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 15px #00ffe7;
+}
+
+/* Paragraph */
+p{
+    line-height:1.7;
+    color:#e0f7fa;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    margin-top:30px;
+    color:#aaa;
 }
