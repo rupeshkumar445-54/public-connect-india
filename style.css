@@ -1,40 +1,30 @@
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #f4f4f4;
-}
-
-header {
-    background: #ff6600;
-    color: white;
-    padding: 20px;
+.hero{
+    background: linear-gradient(135deg, #1f2933, #0f172a, #111827);
+    background-size: 400% 400%;
+    animation: bgmove 8s ease infinite;
+    color: #ffffff;
+    padding: 70px 20px;
     text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+    letter-spacing: 1px;
 }
 
-nav {
-    background: #222;
-    padding: 10px;
-    text-align: center;
+@keyframes bgmove {
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
 }
 
-nav a {
-    color: white;
-    margin: 10px;
-    text-decoration: none;
+.hero h1{
+    font-size: 40px;
+    font-weight: 800;
+    text-transform: uppercase;
+    background: linear-gradient(to right, #facc15, #ffffff, #22d3ee);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
 }
 
-section {
-    background: white;
-    margin: 15px;
-    padding: 20px;
-    border-radius: 6px;
-}
-
-a {
-    display: inline-block;
-    background: #25D366;
-    color: white;
-    padding: 10px 15px;
-    text-decoration: none;
-    margin-top: 10px;
+.hero p{
+    font-size: 16px;
+    opacity: 0.9;
 }
